@@ -1,0 +1,73 @@
+/* ==========================================================================
+   TrafficPulse Design System — Light SaaS Theme Tokens
+   Pure white (#FFFFFF), Ice blue (#EFF7FC), Deep teal (#087F8C),
+   Soft cyan (#BCE9EF), and Dark navy headings (#173B57).
+   ========================================================================== */
+
+:root {
+  /* Core Light Backgrounds */
+  --tp-bg-white: #FFFFFF;
+  --tp-bg-ice: #EFF7FC;
+  --tp-bg-ice-soft: #F7FBFE;
+  --tp-bg-subtle: #E5F2FA;
+
+  /* Card & Chrome Surfaces */
+  --tp-surface-card: #FFFFFF;
+  --tp-surface-sidebar: #FFFFFF;
+  --tp-surface-header: rgba(255, 255, 255, 0.92);
+  --tp-surface-hover: #F4FAFD;
+
+  /* Brand Accents */
+  --tp-teal: #087F8C;
+  --tp-teal-hover: #066671;
+  --tp-teal-tint: rgba(8, 127, 140, 0.08);
+  --tp-teal-tint-strong: rgba(8, 127, 140, 0.14);
+  --tp-cyan-soft: #BCE9EF;
+  --tp-cyan-wash: #E6F7FA;
+
+  /* Typography Colors */
+  --tp-navy: #173B57;
+  --tp-text-primary: #173B57;
+  --tp-text-body: #4E687D;
+  --tp-text-muted: #6C8599;
+
+  /* Borders & Dividers */
+  --tp-border-subtle: #D5E4EF;
+  --tp-border-medium: #BDD4E4;
+  --tp-border-teal: rgba(8, 127, 140, 0.35);
+
+  /* Semantic Status Pills (Light Theme) */
+  --tp-status-ok-bg: #E6F7F4;
+  --tp-status-ok-text: #0B6E5C;
+  --tp-status-warn-bg: #FFF5E6;
+  --tp-status-warn-text: #9A5B00;
+  --tp-status-alert-bg: #FDECEC;
+  --tp-status-alert-text: #A82828;
+
+  /* Typography Families */
+  --tp-font-display: 'Space Grotesk', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --tp-font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --tp-font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  /* Layout Dimensions */
+  --tp-sidebar-width: 256px;
+  --tp-header-height: 68px;
+  --tp-content-max: 1280px;
+  --tp-gutter: clamp(1rem, 2.5vw, 2rem);
+
+  /* Radii */
+  --tp-radius-sm: 8px;
+  --tp-radius-md: 12px;
+  --tp-radius-lg: 16px;
+  --tp-radius-pill: 9999px;
+
+  /* Elevation Shadows */
+  --tp-shadow-card: 0 1px 2px rgba(23, 59, 87, 0.05), 0 8px 24px rgba(23, 59, 87, 0.04);
+  --tp-shadow-card-hover: 0 4px 12px rgba(23, 59, 87, 0.07), 0 16px 32px rgba(8, 127, 140, 0.08);
+  --tp-shadow-drawer: 0 18px 40px rgba(23, 59, 87, 0.14);
+
+  /* Motion */
+  --tp-ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --tp-duration-fast: 160ms;
+  --tp-duration-med: 260ms;
+}
